@@ -1,3 +1,10 @@
 [submodule "assignment-autotest"]
 	path = assignment-autotest
 	url = https://github.com/cu-ecen-aeld/assignment-autotest.git
+
+[submodule "yocto-poky"]
+	path = yocto-poky
+	url = https://git.yoctoproject.org/poky
+[submodule "poky"]
+	path = poky
+	url = https://git.yoctoproject.org/poky
